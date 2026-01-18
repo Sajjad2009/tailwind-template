@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+	/* colors */
+	--color-primary: #1e3a8a;
+	--color-secondary: #facc15;
+	--color-alice-blue: #e5f5f7;
+	--color-border: #eeeeee;
+	--color-blue-border: #4b61a1;
+	--color-offWhite: #f9fafb;
+	--color-headline-black: #111827;
+	--color-paragraph: #5b6473;
+	--color-white: #ffffff;
+	--color-red-new: #ff4747;
+	--color-gray-500: #6b7280;
+	--color-secondary-light: #4d4e4f;
+	--sal-duration: 2s;
+
+	/* shadow */
+
+	--shadow-light: 0px 7px 35px 4px rgba(0, 0, 0, 0.04);
+
+	/* spacing */
+	--spacing-30: 30px;
+	--spacing-100: 100px;
+
+	/* fonts */
+	--font-marcellus: "Marcellus", serif;
+	--font-dm-sans: "DM Sans", sans-serif;
+
+	/* text-size */
+	--text-10: 10px;
+	--text-10--line-height: 100%;
+	--text-12: 12px;
+	--text-12--line-height: 14px;
+	--text-12--letter-spacing: 0.02em;
+	--text-14: 14px;
+	--text-14--line-height: 130%;
+	--text-16: 16px;
+	--text-16--line-height: 150%;
+	--text-16p: 16px;
+	--text-16p--line-height: 150%;
+	--text-16p--letter-spacing: -0.01em;
+
+	--text-18: 18px;
+	--text-18--line-height: 130%;
+	/* --text-20: 20px; */
+	--text-20: 20px;
+	--text-20--line-height: 130%;
+
+	--text-24: clamp(20px, 2vw, 24px);
+	--text-24--line-height: 120%;
+
+	--text-32: clamp(24px, 3vw, 32px);
+	--text-32--line-height: 130%;
+
+	--text-42: clamp(30px, 3vw, 42px);
+	--text-42--line-height: 120%;
+
+	--text-52: clamp(32px, 3vw, 52px);
+	--text-52--line-height: 120%;
+
+	--text-62: clamp(34px, 5vw, 62px);
+	--text-62--line-height: 120%;
+}
+
+@layer base {
+	*,
+	*::before,
+	*::after {
+		@apply m-0 p-0;
+	}
+
+	html {
+		@apply scroll-smooth;
+	}
+
+	body {
+		@apply text-paragraph font-dm-sans text-16 overflow-x-hidden bg-white scroll-smooth;
+	}
+
+	.container-x {
+		@apply max-w-[1440px] w-full mx-auto px-4 2xl:px-0;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5 {
+		@apply font-marcellus text-headline-black;
+	}
+
+	h1 {
+		@apply text-62;
+	}
+	h2 {
+		@apply text-42;
+	}
+	h3 {
+		@apply text-32;
+	}
+	h4 {
+		@apply text-24;
+	}
+	h5 {
+		@apply text-20;
+	}
+
+	h6 {
+		@apply text-18 text-headline-black;
+	}
+
+	a {
+		@apply text-18 text-headline-black;
+	}
+	p {
+		@apply text-16;
+	}
+
+	/* li {
+    @apply list-none;
+  } */
+
+	button {
+		@apply cursor-pointer;
+	}
+}
+
+@layer components {
+}
+
+@layer utilities {
+}
